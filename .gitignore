@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# SQLite/DB
+*.db
+*.sqlite3
+guardian_mesh.db
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.suo
+ntuser.*
+NTUSER.*
+*.lnk
+Thumbs.db
